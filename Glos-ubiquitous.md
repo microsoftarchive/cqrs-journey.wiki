@@ -1,0 +1,3 @@
+# Ubiquitous language
+
+An Ubiquitous Language is the language or argot used by the Domain Experts for one or more specific Bounded Contexts. Each Bounded Context can have a different Ubiquitous Language even within the same Composite Application that can have several Bounded Contexts. The Ubiquitous Language (Domain terms, verbs, technical words, etc.) should be directly propagated from the Domain experts to the development team. Therefore, the code should use those specific words when coding (setting the names to entities, fields, Commands, Queries, variables, etc.). There shouldn't be any translation between Domain Experts terms and developers terms.
